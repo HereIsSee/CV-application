@@ -1,5 +1,5 @@
 import { useState } from 'react';
-// import defaultPhoto from 'default-photo.webp';
+import defaultPhoto from '../assets/default-photo.webp';
 function CV(){
     const [generalInformation, setGeneralInformation] = useState({name: "", email: "", phone: ""});
     const [educationalExperience, setEducationalExperience] = useState({shoolName: "", titleOfStudy: "", dateOfStudy: ""});
@@ -8,7 +8,7 @@ function CV(){
     return(
         <div className='CV'>
             <div className='left-section'>
-                <img  src='' alt="placeholder photo of a man" />
+                <img  src={defaultPhoto} alt="placeholder photo of a man" />
             </div>
             <div className='right-section'>
                 <div className='header'>
