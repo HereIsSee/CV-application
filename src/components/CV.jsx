@@ -1,56 +1,32 @@
 import { useState } from 'react';
 import defaultPhoto from '../assets/default-photo.webp';
+
+import Contacts from './Contacts';
+import Header from './Header';
+import Description from './Description';
+import Experience from './Experience';
+import Qualifications from './Qualifications';
+
+
 function CV(){
-    const [generalInformation, setGeneralInformation] = useState({name: "", email: "", phone: ""});
-    const [educationalExperience, setEducationalExperience] = useState({shoolName: "", titleOfStudy: "", dateOfStudy: ""});
-    const [practicalExperience, setPracticalExperience] = useState({companyName: "", positionTitle: "", mainResponsabilities:"", dateFrom: "", dateTo: ""});
+    const [fullName, setFullName] = useState('John Brown');
+
 
     return(
         <div className='container'>
             <div className='left-section'>
                 <img  src={defaultPhoto} alt="placeholder photo of a man" />
 
-                <div className='contacts'>
-                    <h1>Contacts</h1>
-                    <div className='item'>
-                        <div>Phone Number</div>
-                        <div>+370 60288266</div>
-                    </div>
-
-                    <div className='item'>
-                        <div>Email</div>
-                        <div>biramantvydas@gmail.com</div>
-                    </div>
-                </div>
+                <Contacts phoneNumber={"+370 60288266"} email={"biramantvydas@gmail.com"}/>
             </div>
             <div className='right-section'>
-                <div className='header'>
-                    <h1>Mantvydas Bira</h1>
-                    <h2>Junior Programmer</h2>
-                
-                    <hr className='line'/>
-                </div>
+                <Header fullName={"Mantvydas Bira"} position={"Junior Programmer"}/>
 
-                <div className="description">
-                    <h2>Description</h2>
-                    <p>
-                        yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada ydayada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada 
-                    </p>
-                </div>
+                <Description text={"yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada ydayada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada "}/>
 
-                <div className='experience'>
-                    <h2>Experience</h2>
-                    <p>
-                        yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada ydayada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada 
-                    </p>
-                </div>
+                <Experience companyName="Presta Rock" positionTitle="Junior Programmer" mainResponsabilities="Debugging code, creating small changes to applications, setting up new projects" dateFrom="2025-03" dateTo="2025-06"/>
 
-                <div className="qualifications">
-                    <h2>Qualifications</h2>
-                    <p>
-                        yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada ydayada yda yada yda yada yda yada yda yada yda yada yda yada yda yada yda yada 
-                    </p>
-                </div>
+                <Qualifications schoolName={"Kauno Technologiju Universitetas"} titleOfStudy={"Bachelor's of Computer Science"} dateOfStudy={"2025"} />
             </div>
         </div>
     );
